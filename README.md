@@ -1,2 +1,3 @@
 # IMC_M1
 Curso funadamentos de python
+Para la realizacion de mi programa en pytton fueron muchos rasgos a considerar , me costo un poco ya que se me complicaron las reglas y como poder ejecutarlas y que aun funcionaran  , me agradaron las clases y los ejemplos que nos ofrecen con el fin de ir conociendo y poniendo en practica lo aprendido y pues claro quiero seguir aprendiendo para poder aplicarlo en mi area de trabajo agilizando mis documentos y creando algo nuevo....
